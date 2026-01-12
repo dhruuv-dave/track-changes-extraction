@@ -1,0 +1,70 @@
+Traceback (most recent call last):
+  File "E:\trackchanges -antigravity\extract.py", line 467, in main
+    print_terminal_output(track_changes, comments, input_path.name)
+  File "E:\trackchanges -antigravity\extract.py", line 336, in print_terminal_output
+    print(
+  File "C:\Users\dhruv.dave\AppData\Roaming\uv\python\cpython-3.12.12-windows-x86_64-none\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2011' in position 69: character maps to <undefined>
+
+Processing: sponser.docx
+Extracting track changes and comments...
+DEBUG: INS content='11' parent_id=para1226
+DEBUG: INS content='16' parent_id=para1451
+DEBUG: INS content='17' parent_id=para1475
+DEBUG: INS content='15' parent_id=para1548
+DEBUG: DEL content='11' parent_id=para1226
+DEBUG: DEL content='16' parent_id=para1451
+DEBUG: DEL content='17' parent_id=para1475
+DEBUG: DEL content='15' parent_id=para1548
+
+================================================================================
+                     TRACK CHANGES AND COMMENTS EXTRACTION                      
+                               File: sponser.docx                               
+================================================================================
+
+--------------------------------------------------------------------------------
+TRACK CHANGES (15 found)
+--------------------------------------------------------------------------------
+
+[1] Type: INSERTION
+    Author: Dhruv Dave
+    Date: 2026-01-10 09:08:00
+    Content: 11
+
+[2] Type: INSERTION
+    Author: Dhruv Dave
+    Date: 2026-01-10 09:08:00
+    Content: 16
+
+[3] Type: INSERTION
+    Author: Dhruv Dave
+    Date: 2026-01-10 09:08:00
+    Content: 17
+
+[4] Type: INSERTION
+    Author: Dhruv Dave
+    Date: 2026-01-10 09:08:00
+    Content: 15
+
+[5] Type: DELETION
+    Author: Dhruv Dave
+    Date: 2026-01-10 09:08:00
+    Content: 24-VIN-0369
+
+[6] Type: DELETION
+    Author: Dhruv Dave
+    Date: 2026-01-10 09:08:00
+    Content: An Open Label, Balanced, Randomized, Single-Dose, Two-Treatment, Two-Sequence, Two-Period, Two-Way Crossover, Oral, Comparative Bioavailability Study of Brivaracetam Extended-Release Tablets 240 mg ( ...
+
+[7] Type: DELETION
+    Author: Dhruv Dave
+    Date: 2026-01-10 09:08:00
+    Content: Test Product (T): Brivaracetam Extended Release Tablets 240 mg Reference Products (R): Brivaracetam tablets 100 mg
+
+[8] Type: DELETION
+    Author: Dhruv Dave
+    Date: 2026-01-10 09:08:00
+
+Error processing document: 'charmap' codec can't encode character '\u2011' in position 69: character maps to <undefined>
